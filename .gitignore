@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+# Jupyter
+.ipynb_checkpoints/
+# Environments
+.env
+*.env
+# Data files (don't commit large datasets)
+data/raw/
+*.csv
+*.xlsx
+*.parquet
+# Model files
+*.pkl
+*.joblib
+*.h5
+# OS files
+.DS_Store
+Thumbs.db
+EOF
